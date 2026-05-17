@@ -1,0 +1,2846 @@
+
+:root {
+
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  color: #111827;
+
+  background: #f8fafc;
+
+}
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+}
+
+button,
+
+select,
+
+input {
+
+  font: inherit;
+
+}
+
+.app {
+
+  max-width: 1480px;
+
+  margin: 0 auto;
+
+  padding: 26px;
+
+}
+
+.hero {
+
+  display: grid;
+
+  grid-template-columns: 1fr auto;
+
+  gap: 24px;
+
+  align-items: center;
+
+  padding: 32px;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 30px;
+
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+
+}
+
+.eyebrow {
+
+  margin: 0 0 8px;
+
+  color: #2563eb;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+
+  font-size: 13px;
+
+}
+
+h1 {
+
+  margin: 0;
+
+  font-size: clamp(34px, 6vw, 68px);
+
+  line-height: 0.95;
+
+  letter-spacing: -0.05em;
+
+}
+
+.heroText {
+
+  max-width: 920px;
+
+  font-size: 18px;
+
+  line-height: 1.65;
+
+  color: #475569;
+
+}
+
+.heroBadge {
+
+  min-width: 190px;
+
+  height: 190px;
+
+  border-radius: 36px;
+
+  border: 1px solid #dbeafe;
+
+  background: linear-gradient(180deg, #eff6ff, #ffffff);
+
+  display: grid;
+
+  place-items: center;
+
+  padding: 20px;
+
+  text-align: center;
+
+}
+
+.heroBadge strong {
+
+  font-size: 54px;
+
+  line-height: 1;
+
+}
+
+.heroBadge span {
+
+  color: #475569;
+
+  font-weight: 700;
+
+}
+
+.presetRow {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin: 20px 0;
+
+}
+
+.presetRow button {
+
+  border: 1px solid #dbeafe;
+
+  background: white;
+
+  padding: 12px 16px;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+
+  font-weight: 800;
+
+  color: #1e3a8a;
+
+  display: inline-flex;
+
+  gap: 8px;
+
+  align-items: center;
+
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+
+}
+
+.presetRow button:hover {
+
+  transform: translateY(-1px);
+
+}
+
+.grid {
+
+  display: grid;
+
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.75fr);
+
+  gap: 18px;
+
+  margin-bottom: 18px;
+
+}
+
+.topGrid {
+
+  grid-template-columns: minmax(0, 1.25fr) minmax(340px, 0.65fr);
+
+}
+
+.card {
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 28px;
+
+  padding: 22px;
+
+  box-shadow: 0 16px 50px rgba(15, 23, 42, 0.07);
+
+  min-width: 0;
+
+}
+
+.cardTitle {
+
+  display: flex;
+
+  gap: 10px;
+
+  align-items: center;
+
+  margin-bottom: 14px;
+
+}
+
+.cardTitle h2 {
+
+  font-size: 20px;
+
+  margin: 0;
+
+  letter-spacing: -0.02em;
+
+}
+
+.mitoWrap {
+
+  width: 100%;
+
+  overflow: hidden;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 24px;
+
+  background: white;
+
+}
+
+.mitoSvg {
+
+  width: 100%;
+
+  height: auto;
+
+  display: block;
+
+}
+
+.stateBox {
+
+  border-radius: 24px;
+
+  padding: 18px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e5e7eb;
+
+  margin-bottom: 16px;
+
+}
+
+.stateBox strong {
+
+  font-size: 24px;
+
+}
+
+.stateBox p {
+
+  color: #475569;
+
+  line-height: 1.55;
+
+}
+
+.miniNote {
+
+  font-size: 14px;
+
+}
+
+.metrics {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+}
+
+.metric {
+
+  border-radius: 20px;
+
+  background: #fff;
+
+  border: 1px solid #e5e7eb;
+
+  padding: 14px;
+
+}
+
+.metric span {
+
+  color: #64748b;
+
+  display: block;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+}
+
+.metric strong {
+
+  font-size: 32px;
+
+  display: block;
+
+}
+
+.metric small {
+
+  color: #64748b;
+
+}
+
+.controls {
+
+  display: grid;
+
+  gap: 13px;
+
+}
+
+.sliderBox {
+
+  display: grid;
+
+  gap: 8px;
+
+}
+
+.sliderTop {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  color: #334155;
+
+  font-weight: 750;
+
+}
+
+input[type="range"] {
+
+  width: 100%;
+
+  accent-color: #2563eb;
+
+}
+
+.selectorBlock {
+
+  display: grid;
+
+  gap: 14px;
+
+}
+
+.selectorBlock label {
+
+  display: grid;
+
+  gap: 8px;
+
+  font-weight: 800;
+
+  color: #334155;
+
+}
+
+select {
+
+  width: 100%;
+
+  border-radius: 16px;
+
+  border: 1px solid #cbd5e1;
+
+  padding: 12px;
+
+  background: white;
+
+}
+
+.tissueCard {
+
+  margin: 16px 0;
+
+  display: flex;
+
+  gap: 14px;
+
+  align-items: flex-start;
+
+  padding: 16px;
+
+  border-radius: 22px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e5e7eb;
+
+}
+
+.tissueCard strong {
+
+  font-size: 20px;
+
+}
+
+.tissueCard p,
+
+.card p {
+
+  color: #475569;
+
+  line-height: 1.6;
+
+}
+
+.interpretation {
+
+  display: grid;
+
+  gap: 12px;
+
+}
+
+.interpretation p {
+
+  margin: 0;
+
+  border-radius: 18px;
+
+  padding: 14px;
+
+  background: #f8fafc;
+
+  border: 1px solid #e5e7eb;
+
+}
+
+.footer {
+
+  padding: 24px;
+
+  color: #64748b;
+
+  text-align: center;
+
+}
+
+.recharts-wrapper {
+
+  font-size: 12px;
+
+}
+
+@media (max-width: 980px) {
+
+  .app {
+
+    padding: 14px;
+
+  }
+
+  .hero {
+
+    grid-template-columns: 1fr;
+
+    padding: 22px;
+
+  }
+
+  .heroBadge {
+
+    width: 100%;
+
+    height: auto;
+
+    min-height: 135px;
+
+  }
+
+  .grid,
+
+  .topGrid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .metrics {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .presetRow button {
+
+    width: 100%;
+
+    justify-content: center;
+
+  }
+
+}
+
+
+.evidenceBox {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 22px;
+  background: #faf5ff;
+  border: 1px solid #e9d5ff;
+  margin-bottom: 18px;
+}
+
+.evidenceBox strong {
+  font-size: 18px;
+  color: #581c87;
+}
+
+.evidenceBox p {
+  margin: 6px 0 0;
+  color: #4c1d95;
+  line-height: 1.6;
+}
+
+.summaryText {
+  display: grid;
+  gap: 14px;
+}
+
+.summaryText p {
+  margin: 0;
+  border-radius: 18px;
+  padding: 16px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  line-height: 1.7;
+  color: #475569;
+}
+
+@media (max-width: 700px) {
+  .evidenceBox {
+    grid-template-columns: 1fr;
+  }
+}
+
+.knowledgeGrid,
+.drugGrid,
+.assayGrid,
+.resourceGrid {
+  display: grid;
+  gap: 14px;
+}
+
+.knowledgeCard,
+.drugCard,
+.assayCard {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.knowledgeCard h3,
+.drugCard h3,
+.assayCard h3 {
+  margin: 8px 0;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.knowledgeCard p,
+.drugCard p,
+.assayCard p {
+  margin: 8px 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.knowledgeCard a {
+  display: inline-flex;
+  margin-top: 8px;
+  font-weight: 800;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.knowledgeCard a:hover {
+  text-decoration: underline;
+}
+
+.pillLabel {
+  display: inline-flex;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  color: #1e3a8a;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.miniBars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.miniBars span {
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.tagWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tagWrap span {
+  border-radius: 999px;
+  padding: 8px 11px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.resourceGrid {
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.resourceLink {
+  display: grid;
+  gap: 4px;
+  padding: 15px;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  text-decoration: none;
+  color: #111827;
+  background: #ffffff;
+}
+
+.resourceLink:hover {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.resourceLink span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.resourceLink strong {
+  font-size: 16px;
+}
+
+.brandNav {
+  position: sticky;
+  top: 12px;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  border-radius: 26px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #111827;
+}
+
+.brandLogo {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-weight: 1000;
+  letter-spacing: -0.08em;
+  color: white;
+  background:
+    radial-gradient(circle at 30% 25%, #93c5fd 0, #2563eb 35%, transparent 36%),
+    linear-gradient(135deg, #111827, #2563eb 55%, #7c3aed);
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.28);
+}
+
+.brandMark strong {
+  display: block;
+  font-size: 18px;
+  letter-spacing: -0.03em;
+}
+
+.brandMark span {
+  display: block;
+  max-width: 560px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.brandLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.brandLinks a {
+  text-decoration: none;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.brandLinks a:hover {
+  background: #dbeafe;
+}
+
+.aaideaIntro {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+  align-items: center;
+  margin: 18px 0;
+  padding: 24px;
+  border-radius: 28px;
+  border: 1px solid #dbeafe;
+  background:
+    radial-gradient(circle at top left, rgba(219, 234, 254, 0.9), transparent 35%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  box-shadow: 0 16px 50px rgba(15, 23, 42, 0.06);
+}
+
+.aaideaIntro h2,
+.sectionHeader h2 {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 42px);
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.aaideaIntro p,
+.sectionHeader p {
+  color: #475569;
+  line-height: 1.7;
+  max-width: 980px;
+}
+
+.primaryBrandButton {
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #111827, #2563eb);
+  border-radius: 999px;
+  padding: 14px 18px;
+  font-weight: 900;
+  box-shadow: 0 14px 36px rgba(37, 99, 235, 0.24);
+  white-space: nowrap;
+}
+
+.aaideaEcosystem {
+  margin: 18px 0;
+  padding: 24px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 30px;
+  box-shadow: 0 16px 50px rgba(15, 23, 42, 0.07);
+}
+
+.sectionHeader {
+  margin-bottom: 18px;
+}
+
+.appLinkGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.appLinkCard {
+  display: grid;
+  gap: 9px;
+  min-height: 220px;
+  padding: 18px;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+  background:
+    radial-gradient(circle at top right, rgba(219, 234, 254, 0.8), transparent 34%),
+    #ffffff;
+  text-decoration: none;
+  color: #111827;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.appLinkCard:hover {
+  transform: translateY(-3px);
+  border-color: #93c5fd;
+  box-shadow: 0 16px 36px rgba(37, 99, 235, 0.12);
+}
+
+.appLinkCard span {
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  color: #1e3a8a;
+  font-size: 12px;
+  font-weight: 1000;
+}
+
+.appLinkCard strong {
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.appLinkCard p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.appLinkCard em {
+  align-self: end;
+  color: #2563eb;
+  font-style: normal;
+  font-weight: 1000;
+}
+
+.footerBrand {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.footerBrand strong {
+  color: #111827;
+  font-size: 18px;
+}
+
+.footerBrand p {
+  margin: 8px 0;
+}
+
+.footerBrand a {
+  color: #2563eb;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.footerBrand a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .brandNav,
+  .aaideaIntro {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .brandNav {
+    position: static;
+  }
+
+  .brandLinks {
+    justify-content: flex-start;
+  }
+
+  .primaryBrandButton {
+    text-align: center;
+  }
+
+  .footerBrand {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.app {
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.app.dark {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.2), transparent 28%),
+    radial-gradient(circle at top right, rgba(124, 58, 237, 0.18), transparent 30%),
+    #020617;
+  color: #e5e7eb;
+}
+
+.app.dark .hero,
+.app.dark .card,
+.app.dark .brandNav,
+.app.dark .aaideaIntro,
+.app.dark .aaideaEcosystem,
+.app.dark .heroBadge,
+.app.dark .metric,
+.app.dark .stateBox,
+.app.dark .tissueCard,
+.app.dark .interpretation p,
+.app.dark .summaryText p,
+.app.dark .knowledgeCard,
+.app.dark .drugCard,
+.app.dark .assayCard,
+.app.dark .resourceLink,
+.app.dark .appLinkCard {
+  background: rgba(15, 23, 42, 0.86);
+  border-color: rgba(148, 163, 184, 0.25);
+  color: #e5e7eb;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.app.dark .heroText,
+.app.dark .card p,
+.app.dark .stateBox p,
+.app.dark .tissueCard p,
+.app.dark .interpretation p,
+.app.dark .summaryText p,
+.app.dark .knowledgeCard p,
+.app.dark .drugCard p,
+.app.dark .assayCard p,
+.app.dark .footer,
+.app.dark .brandMark span,
+.app.dark .sectionHeader p {
+  color: #cbd5e1;
+}
+
+.app.dark .eyebrow {
+  color: #93c5fd;
+}
+
+.app.dark select,
+.app.dark input,
+.app.dark .visualSelect {
+  background: #020617;
+  color: #e5e7eb;
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+.app.dark .brandLinks a,
+.app.dark .brandToggles button,
+.app.dark .visualSelect,
+.app.dark .presetRow button,
+.app.dark .pillLabel,
+.app.dark .appLinkCard span {
+  background: rgba(30, 41, 59, 0.9);
+  color: #dbeafe;
+  border-color: rgba(147, 197, 253, 0.3);
+}
+
+.app.dark .mitoWrap {
+  background: #020617;
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+.app.dark .mitoSvg rect:first-child {
+  fill: #020617;
+}
+
+.app.dark .mitoSvg text {
+  fill: #e5e7eb;
+}
+
+.app.dark .mitoSvg ellipse,
+.app.dark .mitoSvg rect,
+.app.dark .mitoSvg circle {
+  stroke: #cbd5e1;
+}
+
+.brandToggles {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.iconToggle,
+.visualSelect {
+  border: 1px solid #dbeafe;
+  background: #eff6ff;
+  color: #1e3a8a;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 900;
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.visualSelect {
+  appearance: none;
+  min-width: 150px;
+}
+
+.visualModeBanner {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin: 18px 0;
+  padding: 18px;
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at left, rgba(219, 234, 254, 0.95), transparent 30%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  border: 1px solid #dbeafe;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.06);
+}
+
+.app.dark .visualModeBanner {
+  background:
+    radial-gradient(circle at left, rgba(37, 99, 235, 0.24), transparent 35%),
+    rgba(15, 23, 42, 0.86);
+  border-color: rgba(147, 197, 253, 0.3);
+}
+
+.visualModeBanner strong {
+  display: block;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+
+.visualModeBanner p {
+  margin: 4px 0 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.app.dark .visualModeBanner p {
+  color: #cbd5e1;
+}
+
+.visualMetrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.radialMeter {
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 26px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.06);
+}
+
+.app.dark .radialMeter {
+  background: rgba(15, 23, 42, 0.86);
+  border-color: rgba(148, 163, 184, 0.25);
+}
+
+.radialMeter svg {
+  width: 128px;
+  height: 128px;
+  overflow: visible;
+}
+
+.radialTrack {
+  fill: none;
+  stroke: #e5e7eb;
+  stroke-width: 12;
+}
+
+.radialValue {
+  fill: none;
+  stroke: #2563eb;
+  stroke-width: 12;
+  stroke-linecap: round;
+  transition: stroke-dasharray 0.4s ease;
+}
+
+.app.dark .radialTrack {
+  stroke: rgba(148, 163, 184, 0.25);
+}
+
+.app.dark .radialValue {
+  stroke: #93c5fd;
+}
+
+.radialNumber {
+  font-size: 28px;
+  font-weight: 1000;
+  fill: currentColor;
+}
+
+.radialLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.app.dark .radialLabel {
+  color: #dbeafe;
+}
+
+.phaseSpace,
+.cristaePanel,
+.networkMap {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+  color: #111827;
+}
+
+.app.dark .phaseSpace,
+.app.dark .cristaePanel,
+.app.dark .networkMap {
+  color: #e5e7eb;
+}
+
+.phaseSpace svg,
+.cristaePanel svg,
+.networkMap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.phaseText,
+.phaseAxis,
+.visualText,
+.networkNodeText,
+.networkValue {
+  fill: currentColor;
+  font-weight: 900;
+}
+
+.phaseText {
+  font-size: 16px;
+}
+
+.phaseAxis {
+  font-size: 15px;
+}
+
+.phaseDot {
+  fill: #2563eb;
+  stroke: white;
+  stroke-width: 5;
+  filter: drop-shadow(0 10px 16px rgba(37, 99, 235, 0.35));
+  animation: pulseDot 1.6s ease-in-out infinite;
+}
+
+.visualCanvas {
+  fill: #ffffff;
+  stroke: #e5e7eb;
+}
+
+.app.dark .visualCanvas {
+  fill: #020617;
+  stroke: rgba(148, 163, 184, 0.25);
+}
+
+.mitoOuter,
+.mitoInner {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  opacity: 0.85;
+}
+
+.mitoInner {
+  stroke-dasharray: 8 7;
+  opacity: 0.55;
+}
+
+.cristaeLine {
+  fill: none;
+  stroke: #64748b;
+  stroke-width: 8;
+  stroke-linecap: round;
+  opacity: 0.55;
+  animation: cristaeWave 2.4s ease-in-out infinite;
+}
+
+.app.dark .cristaeLine {
+  stroke: #93c5fd;
+  opacity: 0.6;
+}
+
+.atpSynthaseDot {
+  fill: #ffffff;
+  stroke: #2563eb;
+  stroke-width: 4;
+  animation: spinGlow 1.6s linear infinite;
+}
+
+.app.dark .atpSynthaseDot {
+  fill: #020617;
+  stroke: #93c5fd;
+}
+
+.atpStem {
+  stroke: currentColor;
+  stroke-width: 3;
+  opacity: 0.6;
+}
+
+.protonParticle {
+  fill: #16a34a;
+  animation: protonDrift 2.2s ease-in-out infinite;
+}
+
+.leakPath {
+  fill: none;
+  stroke: #ef4444;
+  stroke-width: 4;
+  stroke-linecap: round;
+  animation: leakPulse 1.8s ease-in-out infinite;
+}
+
+.networkLine {
+  stroke: currentColor;
+  stroke-width: 2;
+  opacity: 0.18;
+}
+
+.networkNode {
+  fill: #ffffff;
+  stroke: #2563eb;
+  stroke-width: 3;
+  filter: drop-shadow(0 10px 16px rgba(37, 99, 235, 0.18));
+  animation: nodeFloat 3s ease-in-out infinite;
+}
+
+.app.dark .networkNode {
+  fill: #020617;
+  stroke: #93c5fd;
+}
+
+.networkNodeText {
+  font-size: 13px;
+}
+
+.networkValue {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+@keyframes cristaeWave {
+  0%, 100% { transform: translateY(0); opacity: 0.45; }
+  50% { transform: translateY(-5px); opacity: 0.75; }
+}
+
+@keyframes spinGlow {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(37, 99, 235, 0)); }
+  50% { filter: drop-shadow(0 0 12px rgba(37, 99, 235, 0.55)); }
+}
+
+@keyframes protonDrift {
+  0%, 100% { transform: translateX(0) translateY(0); opacity: 0.3; }
+  50% { transform: translateX(18px) translateY(-8px); opacity: 1; }
+}
+
+@keyframes leakPulse {
+  0%, 100% { stroke-dasharray: 4 12; opacity: 0.35; }
+  50% { stroke-dasharray: 18 8; opacity: 0.9; }
+}
+
+@keyframes nodeFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+@media (max-width: 900px) {
+  .brandToggles {
+    justify-content: flex-start;
+  }
+
+  .visualMetrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .radialMeter svg {
+    width: 108px;
+    height: 108px;
+  }
+}
+
+@media (max-width: 560px) {
+  .visualMetrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+.app.dark .brandMark strong {
+  color: #f8fafc;
+}
+
+.app.dark .brandMark span {
+  color: #dbeafe;
+}
+
+.app.dark .brandLogo {
+  box-shadow: 0 0 24px rgba(96, 165, 250, 0.55), 0 12px 30px rgba(37, 99, 235, 0.28);
+}
+
+.app.dark .brandNav {
+  background:
+    radial-gradient(circle at left, rgba(37, 99, 235, 0.2), transparent 35%),
+    rgba(15, 23, 42, 0.96);
+}
+
+.app.dark .mitoSvg {
+  background: #020617;
+}
+
+.app.dark .mitoSvg rect:first-child {
+  fill: #020617 !important;
+}
+
+.app.dark .mitoSvg ellipse {
+  fill: rgba(15, 23, 42, 0.35) !important;
+  stroke: #dbeafe !important;
+}
+
+.app.dark .mitoSvg ellipse:nth-of-type(2) {
+  stroke: #93c5fd !important;
+  opacity: 0.75;
+}
+
+.app.dark .mitoSvg path {
+  stroke-opacity: 0.95;
+}
+
+.app.dark .mitoSvg text {
+  fill: #f8fafc !important;
+  opacity: 1 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+.app.dark .mitoSvg g rect,
+.app.dark .mitoSvg g circle {
+  fill: #0f172a !important;
+  stroke: #93c5fd !important;
+}
+
+.app.dark .mitoSvg g[opacity] text {
+  fill: #f8fafc !important;
+}
+
+.app.dark .mitoSvg .faintLabel,
+.app.dark .mitoSvg text[opacity] {
+  opacity: 1 !important;
+}
+
+.app.dark .mitoWrap {
+  background:
+    radial-gradient(circle at center, rgba(37, 99, 235, 0.08), transparent 45%),
+    #020617;
+  border-color: rgba(147, 197, 253, 0.35);
+}
+
+.mitoBackground {
+  fill: #ffffff;
+}
+
+.mitoBody {
+  fill: #ffffff;
+  stroke: #111827;
+  stroke-width: 3;
+}
+
+.mitoMatrix {
+  fill: rgba(248, 250, 252, 0.7);
+  stroke: #64748b;
+  stroke-width: 2;
+  stroke-dasharray: 8 7;
+}
+
+.proteinBox {
+  fill: #f8fafc;
+  stroke: #111827;
+  stroke-width: 3;
+}
+
+.proteinInner {
+  fill: #ffffff;
+  stroke: #111827;
+  stroke-width: 2;
+}
+
+.ak2Node {
+  fill: #ffffff;
+  stroke: #be123c;
+  stroke-width: 4;
+}
+
+.aifm1Node {
+  fill: #ffffff;
+  stroke: #2563eb;
+  stroke-width: 4;
+}
+
+.nadhNode {
+  fill: #ffffff;
+  stroke: #16a34a;
+  stroke-width: 4;
+}
+
+.nadNode {
+  fill: #ffffff;
+  stroke: #7c3aed;
+  stroke-width: 4;
+}
+
+.app.dark .mitoBackground {
+  fill: #020617;
+}
+
+.app.dark .mitoBody {
+  fill: rgba(15, 23, 42, 0.92) !important;
+  stroke: #bfdbfe !important;
+}
+
+.app.dark .mitoMatrix {
+  fill: rgba(30, 41, 59, 0.55) !important;
+  stroke: #60a5fa !important;
+}
+
+.app.dark .proteinBox,
+.app.dark .proteinInner {
+  fill: #0f172a !important;
+  stroke: #e0f2fe !important;
+}
+
+.app.dark .ak2Node {
+  fill: #111827 !important;
+  stroke: #fb7185 !important;
+}
+
+.app.dark .aifm1Node {
+  fill: #111827 !important;
+  stroke: #60a5fa !important;
+}
+
+.app.dark .nadhNode {
+  fill: #111827 !important;
+  stroke: #4ade80 !important;
+}
+
+.app.dark .nadNode {
+  fill: #111827 !important;
+  stroke: #c084fc !important;
+}
+
+.app.dark .card {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.94), rgba(2, 6, 23, 0.92)),
+    radial-gradient(circle at top right, rgba(37, 99, 235, 0.14), transparent 35%);
+}
+
+.app.dark .cardTitle h2 {
+  color: #f8fafc;
+}
+
+.app.dark .metric {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(30, 41, 59, 0.82));
+  border-color: rgba(147, 197, 253, 0.26);
+}
+
+.app.dark .metric span {
+  color: #93c5fd;
+}
+
+.app.dark .metric strong {
+  color: #f8fafc;
+}
+
+.app.dark .stateBox strong {
+  color: #f8fafc;
+}
+
+.app.dark .stateBox {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 40%),
+    rgba(15, 23, 42, 0.9);
+}
+
+.app.dark .presetRow button:hover,
+.app.dark .brandLinks a:hover,
+.app.dark .iconToggle:hover {
+  background: rgba(37, 99, 235, 0.35);
+  border-color: #93c5fd;
+  transform: translateY(-1px);
+}
+
+.hero,
+.card,
+.brandNav,
+.aaideaIntro,
+.aaideaEcosystem,
+.metric,
+.stateBox,
+.mitoWrap {
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.18s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.app.dark .card:hover {
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.45),
+    0 0 30px rgba(37, 99, 235, 0.08);
+}
+
+.quickStatus {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.quickStatus div {
+  padding: 16px;
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.05);
+}
+
+.quickStatus span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 1000;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.quickStatus strong {
+  display: block;
+  margin-top: 6px;
+  color: #111827;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.app.dark .quickStatus div {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.76));
+  border-color: rgba(147, 197, 253, 0.26);
+}
+
+.app.dark .quickStatus span {
+  color: #93c5fd;
+}
+
+.app.dark .quickStatus strong {
+  color: #f8fafc;
+}
+
+@media (max-width: 1000px) {
+  .quickStatus {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .quickStatus {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   HIGH-CONTRAST SCIENTIFIC VISUAL UPGRADE
+   ========================================================= */
+
+.app.dark .recharts-cartesian-grid line {
+  stroke: rgba(147, 197, 253, 0.22) !important;
+}
+
+.app.dark .recharts-text,
+.app.dark .recharts-label,
+.app.dark .recharts-polar-angle-axis-tick-value,
+.app.dark .recharts-polar-radius-axis-tick-value {
+  fill: #e0f2fe !important;
+  opacity: 1 !important;
+  font-weight: 800;
+}
+
+.app.dark .recharts-tooltip-wrapper {
+  filter: drop-shadow(0 18px 35px rgba(0, 0, 0, 0.55));
+}
+
+.app.dark .recharts-default-tooltip {
+  background: rgba(15, 23, 42, 0.98) !important;
+  border: 1px solid rgba(147, 197, 253, 0.45) !important;
+  border-radius: 16px !important;
+  color: #f8fafc !important;
+}
+
+.app.dark .recharts-tooltip-label,
+.app.dark .recharts-tooltip-item {
+  color: #f8fafc !important;
+}
+
+.app.dark .recharts-bar-rectangle path {
+  filter: drop-shadow(0 10px 14px rgba(56, 189, 248, 0.18));
+}
+
+.app.dark .recharts-polar-grid-angle line,
+.app.dark .recharts-polar-grid-concentric path,
+.app.dark .recharts-polar-radius-axis-angle line {
+  stroke: rgba(224, 242, 254, 0.42) !important;
+}
+
+.app.dark .recharts-radar-polygon {
+  stroke: #38bdf8 !important;
+  fill: rgba(56, 189, 248, 0.28) !important;
+  filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.28));
+}
+
+.app.dark .recharts-line-curve {
+  filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.35));
+}
+
+.app.dark .recharts-area-area {
+  fill-opacity: 0.42 !important;
+}
+
+.app.dark .recharts-area-curve {
+  stroke: #38bdf8 !important;
+  stroke-width: 4 !important;
+}
+
+/* Improve visual card text contrast */
+.app.dark .cardTitle svg {
+  color: #93c5fd;
+}
+
+.app.dark .cardTitle h2 {
+  color: #f8fafc !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.app.dark .card > p {
+  color: #dbeafe !important;
+}
+
+/* Stronger evidence box in dark mode */
+.app.dark .evidenceBox {
+  background:
+    radial-gradient(circle at top left, rgba(168, 85, 247, 0.28), transparent 38%),
+    linear-gradient(135deg, rgba(88, 28, 135, 0.72), rgba(15, 23, 42, 0.92));
+  border-color: rgba(216, 180, 254, 0.38);
+}
+
+.app.dark .evidenceBox strong {
+  color: #f5d0fe !important;
+}
+
+.app.dark .evidenceBox p {
+  color: #f3e8ff !important;
+}
+
+/* Make phase-space more readable and colorful */
+.app.dark .phaseSpace svg rect {
+  fill: url(#phaseBgDark) !important;
+  stroke: rgba(147, 197, 253, 0.45) !important;
+}
+
+.app.dark .phaseText,
+.app.dark .phaseAxis {
+  fill: #f8fafc !important;
+  opacity: 1 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.app.dark .phaseDot {
+  fill: #60a5fa !important;
+  stroke: #f8fafc !important;
+  filter:
+    drop-shadow(0 0 14px rgba(96, 165, 250, 0.75))
+    drop-shadow(0 12px 24px rgba(0, 0, 0, 0.5));
+}
+
+/* More colorful mitochondrial animation */
+.app.dark .cristaePanel,
+.app.dark .networkMap,
+.app.dark .phaseSpace {
+  background:
+    radial-gradient(circle at center, rgba(37, 99, 235, 0.12), transparent 48%),
+    #020617;
+}
+
+.app.dark .cristaeLine {
+  stroke: #38bdf8 !important;
+  opacity: 0.9 !important;
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
+}
+
+.app.dark .protonParticle {
+  fill: #22c55e !important;
+  filter: drop-shadow(0 0 8px rgba(34, 197, 94, 0.7));
+}
+
+.app.dark .leakPath {
+  stroke: #fb7185 !important;
+  filter: drop-shadow(0 0 7px rgba(251, 113, 133, 0.55));
+}
+
+.app.dark .atpSynthaseDot {
+  fill: #0f172a !important;
+  stroke: #facc15 !important;
+  filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.55));
+}
+
+.app.dark .visualText {
+  fill: #f8fafc !important;
+  opacity: 1 !important;
+  font-weight: 1000;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+/* Network map contrast */
+.app.dark .networkLine {
+  stroke: rgba(147, 197, 253, 0.38) !important;
+  stroke-width: 3;
+}
+
+.app.dark .networkNode {
+  fill: #0f172a !important;
+  stroke: #38bdf8 !important;
+  stroke-width: 4;
+  filter:
+    drop-shadow(0 0 10px rgba(56, 189, 248, 0.55))
+    drop-shadow(0 12px 24px rgba(0, 0, 0, 0.4));
+}
+
+.app.dark .networkNodeText,
+.app.dark .networkValue {
+  fill: #f8fafc !important;
+  opacity: 1 !important;
+  font-weight: 1000;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+.app.dark label,
+.app.dark .sliderTop,
+.app.dark .selectorBlock label {
+  color: #dbeafe !important;
+}
+
+.app.dark select {
+  background:
+    linear-gradient(180deg, #020617, #0f172a) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(147, 197, 253, 0.42) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+}
+
+.app.dark select option {
+  background: #020617;
+  color: #f8fafc;
+}
+
+.app.dark .tissueCard {
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 42%),
+    rgba(15, 23, 42, 0.94);
+}
+
+.app.dark .tissueCard strong {
+  color: #f8fafc;
+}
+
+.app.dark .tissueCard svg {
+  color: #facc15;
+}
+
+.app.dark .miniNote {
+  color: #bae6fd !important;
+}
+
+/* Improve light mode too */
+.phaseText {
+  fill: #0f172a !important;
+  opacity: 0.88;
+}
+
+.phaseAxis {
+  fill: #0f172a !important;
+  opacity: 0.95;
+}
+
+.evidenceBox {
+  background:
+    radial-gradient(circle at top left, rgba(216, 180, 254, 0.55), transparent 40%),
+    linear-gradient(135deg, #ffffff, #faf5ff);
+}
+
+.evidenceBox p {
+  color: #4c1d95 !important;
+  font-weight: 650;
+}
+
+.evidenceBox strong {
+  color: #581c87 !important;
+}
+
+.colourStateStrip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.colourStateStrip div {
+  position: relative;
+  overflow: hidden;
+  min-height: 96px;
+  border-radius: 24px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 14px 38px rgba(15, 23, 42, 0.06);
+}
+
+.colourStateStrip div::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: var(--w);
+  background:
+    linear-gradient(180deg, rgba(56, 189, 248, 0.15), rgba(37, 99, 235, 0.55)),
+    linear-gradient(90deg, #22c55e, #38bdf8, #6366f1, #c084fc);
+  opacity: 0.86;
+  transition: height 0.35s ease;
+}
+
+.colourStateStrip span,
+.colourStateStrip strong {
+  position: relative;
+  z-index: 1;
+  display: block;
+}
+
+.colourStateStrip span {
+  color: #475569;
+  font-weight: 900;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.colourStateStrip strong {
+  margin-top: 8px;
+  color: #0f172a;
+  font-size: 30px;
+  letter-spacing: -0.04em;
+}
+
+.app.dark .colourStateStrip div {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(2, 6, 23, 0.96));
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.app.dark .colourStateStrip span {
+  color: #dbeafe;
+}
+
+.app.dark .colourStateStrip strong {
+  color: #f8fafc;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+}
+
+.app.dark .colourStateStrip div::before {
+  opacity: 0.78;
+  background:
+    linear-gradient(180deg, rgba(56, 189, 248, 0.18), rgba(37, 99, 235, 0.72)),
+    linear-gradient(90deg, #22c55e, #38bdf8, #818cf8, #e879f9, #fb7185);
+}
+
+@media (max-width: 1100px) {
+  .colourStateStrip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .colourStateStrip {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pdfPreviewPanel {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 20px;
+  align-items: center;
+  margin: 20px 0;
+  padding: 26px;
+  border-radius: 32px;
+  border: 1px solid #dbeafe;
+  background:
+    radial-gradient(circle at top left, rgba(219, 234, 254, 0.9), transparent 35%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+}
+
+.pdfPreviewPanel h2 {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 42px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.pdfPreviewPanel p {
+  color: #475569;
+  line-height: 1.7;
+  max-width: 760px;
+}
+
+.pdfFeatureGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 120px);
+  gap: 10px;
+}
+
+.pdfFeatureGrid div {
+  min-height: 78px;
+  padding: 12px;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.pdfFeatureGrid strong {
+  display: block;
+  color: #2563eb;
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+
+.pdfFeatureGrid span {
+  display: block;
+  margin-top: 4px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.bigPdfButton {
+  border: none;
+  min-width: 230px;
+  min-height: 60px;
+  border-radius: 999px;
+  color: white;
+  background:
+    linear-gradient(135deg, #111827, #2563eb 55%, #7c3aed);
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.28);
+  font-weight: 1000;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.bigPdfButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 55px rgba(37, 99, 235, 0.36);
+}
+
+.app.dark .pdfPreviewPanel {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.22), transparent 35%),
+    linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(2, 6, 23, 0.96));
+  border-color: rgba(147, 197, 253, 0.3);
+}
+
+.app.dark .pdfPreviewPanel h2 {
+  color: #f8fafc;
+}
+
+.app.dark .pdfPreviewPanel p {
+  color: #dbeafe;
+}
+
+.app.dark .pdfFeatureGrid div {
+  background: rgba(15, 23, 42, 0.9);
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.app.dark .pdfFeatureGrid strong {
+  color: #93c5fd;
+}
+
+.app.dark .pdfFeatureGrid span {
+  color: #f8fafc;
+}
+
+@media (max-width: 1100px) {
+  .pdfPreviewPanel {
+    grid-template-columns: 1fr;
+  }
+
+  .pdfFeatureGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .bigPdfButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .pdfFeatureGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.legendStack,
+.methodsBox {
+  display: grid;
+  gap: 14px;
+}
+
+.legendStack article,
+.methodsBox p {
+  margin: 0;
+  padding: 16px;
+  border-radius: 20px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+}
+
+.legendStack strong {
+  display: block;
+  color: #0f172a;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.legendStack p,
+.methodsBox p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+.methodsBox strong {
+  color: #1e3a8a;
+}
+
+.figureExportStudio,
+.equationPanel {
+  margin: 20px 0;
+  padding: 26px;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at top right, rgba(219, 234, 254, 0.9), transparent 35%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  border: 1px solid #dbeafe;
+  box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+}
+
+.figureButtonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.figureButtonGrid button {
+  min-height: 64px;
+  border-radius: 20px;
+  border: 1px solid #dbeafe;
+  background:
+    linear-gradient(135deg, #eff6ff, #ffffff);
+  color: #1e3a8a;
+  font-weight: 1000;
+  cursor: pointer;
+  padding: 14px;
+}
+
+.figureButtonGrid button:hover {
+  transform: translateY(-2px);
+  border-color: #60a5fa;
+  box-shadow: 0 18px 42px rgba(37, 99, 235, 0.16);
+}
+
+.equationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.equationGrid div {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 22px;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.equationGrid strong {
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.equationGrid code {
+  white-space: normal;
+  line-height: 1.6;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.app.dark .legendStack article,
+.app.dark .methodsBox p,
+.app.dark .equationGrid div,
+.app.dark .figureExportStudio,
+.app.dark .equationPanel {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.94), rgba(2, 6, 23, 0.92));
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.app.dark .legendStack strong,
+.app.dark .equationGrid strong {
+  color: #f8fafc;
+}
+
+.app.dark .legendStack p,
+.app.dark .methodsBox p {
+  color: #dbeafe;
+}
+
+.app.dark .methodsBox strong {
+  color: #93c5fd;
+}
+
+.app.dark .equationGrid code {
+  color: #e0f2fe;
+  background: rgba(30, 41, 59, 0.95);
+  border-color: rgba(147, 197, 253, 0.3);
+}
+
+.app.dark .figureButtonGrid button {
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.9));
+  color: #f8fafc;
+  border-color: rgba(147, 197, 253, 0.35);
+}
+
+.app.dark .figureButtonGrid button:hover {
+  background:
+    linear-gradient(135deg, rgba(37, 99, 235, 0.35), rgba(15, 23, 42, 0.95));
+}
+
+.legendStack,
+.methodsBox {
+  display: grid;
+  gap: 14px;
+}
+
+.legendStack article,
+.methodsBox p {
+  margin: 0;
+  padding: 16px;
+  border-radius: 20px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+}
+
+.legendStack strong {
+  display: block;
+  color: #0f172a;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.legendStack p,
+.methodsBox p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+.methodsBox strong {
+  color: #1e3a8a;
+}
+
+.figureExportStudio,
+.equationPanel {
+  margin: 20px 0;
+  padding: 26px;
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at top right, rgba(219, 234, 254, 0.9), transparent 35%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  border: 1px solid #dbeafe;
+  box-shadow: 0 18px 55px rgba(15, 23, 42, 0.08);
+}
+
+.figureButtonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.figureButtonGrid button {
+  min-height: 64px;
+  border-radius: 20px;
+  border: 1px solid #dbeafe;
+  background:
+    linear-gradient(135deg, #eff6ff, #ffffff);
+  color: #1e3a8a;
+  font-weight: 1000;
+  cursor: pointer;
+  padding: 14px;
+}
+
+.figureButtonGrid button:hover {
+  transform: translateY(-2px);
+  border-color: #60a5fa;
+  box-shadow: 0 18px 42px rgba(37, 99, 235, 0.16);
+}
+
+.equationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.equationGrid div {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 22px;
+  border: 1px solid #e5e7eb;
+  background: white;
+}
+
+.equationGrid strong {
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.equationGrid code {
+  white-space: normal;
+  line-height: 1.6;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.app.dark .legendStack article,
+.app.dark .methodsBox p,
+.app.dark .equationGrid div,
+.app.dark .figureExportStudio,
+.app.dark .equationPanel {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.94), rgba(2, 6, 23, 0.92));
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.app.dark .legendStack strong,
+.app.dark .equationGrid strong {
+  color: #f8fafc;
+}
+
+.app.dark .legendStack p,
+.app.dark .methodsBox p {
+  color: #dbeafe;
+}
+
+.app.dark .methodsBox strong {
+  color: #93c5fd;
+}
+
+.app.dark .equationGrid code {
+  color: #e0f2fe;
+  background: rgba(30, 41, 59, 0.95);
+  border-color: rgba(147, 197, 253, 0.3);
+}
+
+.app.dark .figureButtonGrid button {
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.9));
+  color: #f8fafc;
+  border-color: rgba(147, 197, 253, 0.35);
+}
+
+.app.dark .figureButtonGrid button:hover {
+  background:
+    linear-gradient(135deg, rgba(37, 99, 235, 0.35), rgba(15, 23, 42, 0.95));
+}
+
+/* =========================================================
+   ANIMATED VISUAL MODULES, replacing publication sections
+   ========================================================= */
+
+.animatedGallery {
+  margin: 22px 0;
+  padding: 28px;
+  border-radius: 34px;
+  border: 1px solid #dbeafe;
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.22), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(232, 121, 249, 0.18), transparent 34%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  box-shadow: 0 22px 70px rgba(15, 23, 42, 0.09);
+}
+
+.app.dark .animatedGallery {
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.22), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(232, 121, 249, 0.18), transparent 34%),
+    linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(2, 6, 23, 0.98));
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.animationGrid {
+  display: grid;
+  gap: 20px;
+}
+
+.fluxAnimationPanel,
+.energyRiverPanel,
+.stressOrbitPanel {
+  overflow: hidden;
+  border-radius: 30px;
+  border: 1px solid rgba(147, 197, 253, 0.28);
+  background: #020617;
+  box-shadow:
+    inset 0 0 60px rgba(37, 99, 235, 0.12),
+    0 20px 60px rgba(15, 23, 42, 0.15);
+}
+
+.fluxAnimationPanel svg,
+.energyRiverPanel svg,
+.stressOrbitPanel svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fluxOuter {
+  fill: none;
+  stroke: url(#fluxMembrane);
+  stroke-width: 5;
+  filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.45));
+}
+
+.fluxInner {
+  fill: none;
+  stroke: rgba(224, 242, 254, 0.55);
+  stroke-width: 2.5;
+  stroke-dasharray: 10 8;
+}
+
+.fluxCristae {
+  fill: none;
+  stroke: #38bdf8;
+  stroke-width: 8;
+  stroke-linecap: round;
+  opacity: 0.75;
+  filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.5));
+  animation: animatedCristaeFlow 2.8s ease-in-out infinite;
+}
+
+.fluxCristae.second {
+  stroke: #818cf8;
+  opacity: 0.55;
+  animation-delay: 0.4s;
+}
+
+.fluxComplex {
+  fill: rgba(15, 23, 42, 0.95);
+  stroke: #facc15;
+  stroke-width: 4;
+  filter: drop-shadow(0 0 12px rgba(250, 204, 21, 0.5));
+}
+
+.fluxComplex.blue {
+  stroke: #60a5fa;
+  filter: drop-shadow(0 0 12px rgba(96, 165, 250, 0.5));
+}
+
+.fluxComplex.pink {
+  stroke: #fb7185;
+  filter: drop-shadow(0 0 12px rgba(251, 113, 133, 0.5));
+}
+
+.fluxComplex.green {
+  stroke: #4ade80;
+  filter: drop-shadow(0 0 12px rgba(74, 222, 128, 0.5));
+}
+
+.fluxLabel {
+  fill: #f8fafc;
+  font-weight: 1000;
+  font-size: 18px;
+}
+
+.fluxTiny {
+  fill: #dbeafe;
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.fluxTitle {
+  fill: #f8fafc;
+  font-weight: 1000;
+  font-size: 23px;
+  letter-spacing: -0.03em;
+}
+
+.fluxSubtitle {
+  fill: #bae6fd;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.nadhParticle {
+  fill: #22c55e;
+  filter: drop-shadow(0 0 8px rgba(34, 197, 94, 0.85));
+  offset-rotate: 0deg;
+  animation: particleTravel linear infinite;
+}
+
+.atpParticle {
+  fill: #facc15;
+  filter: drop-shadow(0 0 8px rgba(250, 204, 21, 0.95));
+  offset-rotate: 0deg;
+  animation: particleTravel linear infinite;
+}
+
+.rosParticle {
+  fill: #fb7185;
+  filter: drop-shadow(0 0 8px rgba(251, 113, 133, 0.9));
+  offset-rotate: 0deg;
+  animation: particleTravel 2.8s linear infinite;
+}
+
+.energyWave {
+  fill: none;
+  stroke: url(#riverGradient);
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.35));
+  animation: riverPulse 3.2s ease-in-out infinite;
+}
+
+.energyNode circle {
+  fill: rgba(15, 23, 42, 0.95);
+  stroke: #c084fc;
+  stroke-width: 4;
+  filter: drop-shadow(0 0 12px rgba(192, 132, 252, 0.55));
+}
+
+.energyNode.green circle {
+  stroke: #22c55e;
+  filter: drop-shadow(0 0 12px rgba(34, 197, 94, 0.55));
+}
+
+.energyNode.cyan circle {
+  stroke: #38bdf8;
+  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.55));
+}
+
+.energyNode.yellow circle {
+  stroke: #facc15;
+  filter: drop-shadow(0 0 12px rgba(250, 204, 21, 0.55));
+}
+
+.energyNode.red circle {
+  stroke: #fb7185;
+  filter: drop-shadow(0 0 12px rgba(251, 113, 133, 0.55));
+}
+
+.energyNode text {
+  fill: #f8fafc;
+  text-anchor: middle;
+  font-weight: 1000;
+  font-size: 16px;
+}
+
+.orbitRing {
+  fill: none;
+  stroke: rgba(147, 197, 253, 0.32);
+  stroke-width: 2.5;
+  stroke-dasharray: 10 9;
+}
+
+.orbitRing.outer {
+  stroke: rgba(56, 189, 248, 0.45);
+}
+
+.orbitRing.inner {
+  stroke: rgba(232, 121, 249, 0.38);
+}
+
+.centralPulse circle {
+  fill: rgba(15, 23, 42, 0.95);
+  stroke: #38bdf8;
+  stroke-width: 5;
+  filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.65));
+  animation: centralPulse 1.8s ease-in-out infinite;
+}
+
+.centralPulse text {
+  fill: #f8fafc;
+  text-anchor: middle;
+  font-size: 15px;
+  font-weight: 1000;
+}
+
+.orbitNode circle {
+  fill: rgba(15, 23, 42, 0.95);
+  stroke: #facc15;
+  stroke-width: 3.5;
+  filter: drop-shadow(0 0 12px rgba(250, 204, 21, 0.38));
+  animation: orbitNodeGlow 2.3s ease-in-out infinite;
+}
+
+.orbitNode text {
+  fill: #f8fafc;
+  text-anchor: middle;
+  font-size: 13px;
+  font-weight: 1000;
+}
+
+.orbitTracer {
+  fill: none;
+  stroke: #38bdf8;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 30 900;
+  filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.7));
+  animation: orbitTrace 3.5s linear infinite;
+}
+
+@keyframes particleTravel {
+  from {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  to {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes animatedCristaeFlow {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateY(-8px);
+    opacity: 0.95;
+  }
+}
+
+@keyframes riverPulse {
+  0%, 100% {
+    transform: translateY(0) scaleY(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-8px) scaleY(1.06);
+    opacity: 0.85;
+  }
+}
+
+@keyframes centralPulse {
+  0%, 100% {
+    transform: scale(1);
+    stroke-width: 5;
+  }
+  50% {
+    transform: scale(1.08);
+    stroke-width: 7;
+  }
+}
+
+@keyframes orbitNodeGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(250, 204, 21, 0.32));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(250, 204, 21, 0.72));
+  }
+}
+
+@keyframes orbitTrace {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -930;
+  }
+}
+
+@media (max-width: 800px) {
+  .animatedGallery {
+    padding: 18px;
+  }
+
+  .fluxTitle {
+    font-size: 18px;
+  }
+
+  .fluxSubtitle {
+    font-size: 12px;
+  }
+}
+
+.figureExportStudio,
+.equationPanel,
+.pdfPreviewPanel,
+.legendStack,
+.methodsBox {
+  display: none !important;
+}
+
+/* =========================================================
+   WHITE-BACKGROUND MOLECULAR IMAGE GALLERY
+   ========================================================= */
+
+.molecularWhiteGallery {
+  margin: 22px 0;
+  padding: 28px;
+  border-radius: 34px;
+  border: 1px solid #dbeafe;
+  background:
+    radial-gradient(circle at top left, rgba(219, 234, 254, 0.9), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(240, 253, 244, 0.9), transparent 34%),
+    linear-gradient(135deg, #ffffff, #f8fafc);
+  box-shadow: 0 22px 70px rgba(15, 23, 42, 0.09);
+}
+
+.app.dark .molecularWhiteGallery {
+  background:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(34, 197, 94, 0.12), transparent 34%),
+    linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(2, 6, 23, 0.98));
+  border-color: rgba(147, 197, 253, 0.28);
+}
+
+.molecularImageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 18px;
+}
+
+.molecularImageCard {
+  overflow: hidden;
+  border-radius: 28px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.molecularImageCard:hover {
+  transform: translateY(-4px);
+  border-color: #93c5fd;
+  box-shadow: 0 24px 60px rgba(37, 99, 235, 0.16);
+}
+
+.molecularImageHeader {
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px;
+  background:
+    linear-gradient(135deg, #ffffff, #eff6ff);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.molecularImageHeader strong {
+  color: #0f172a;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.molecularImageHeader span {
+  color: #475569;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.molecularCanvas {
+  background: #ffffff !important;
+}
+
+.molecularCanvas svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #ffffff !important;
+}
+
+.app.dark .molecularImageCard {
+  background: #ffffff;
+  border-color: rgba(147, 197, 253, 0.28);
+  box-shadow:
+    0 22px 65px rgba(0, 0, 0, 0.35),
+    0 0 24px rgba(37, 99, 235, 0.1);
+}
+
+.app.dark .molecularImageHeader {
+  background:
+    linear-gradient(135deg, #f8fafc, #dbeafe);
+}
+
+.app.dark .molecularImageHeader strong {
+  color: #0f172a;
+}
+
+.app.dark .molecularImageHeader span {
+  color: #334155;
+}
+
+.app.dark .molecularCanvas,
+.app.dark .molecularCanvas svg {
+  background: #ffffff !important;
+}
+
+/* Keep molecular gallery intentionally white even in dark mode */
+.app.dark .molecularCanvas text {
+  text-shadow: none !important;
+}
+
+@media (max-width: 820px) {
+  .molecularWhiteGallery {
+    padding: 18px;
+  }
+
+  .molecularImageGrid {
+    grid-template-columns: 1fr;
+  }
+}

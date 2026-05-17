@@ -1,0 +1,49 @@
+
+{
+
+  "name": "mitogatekeeper-systems-studio",
+
+  "version": "1.0.0",
+
+  "private": true,
+
+  "description": "Molecular-to-systems mitochondrial energy simulator for NADH, AIFM1, AK2, ATP synthase, ANT, IF1, calcium, cristae architecture and metabolic stress.",
+
+  "scripts": {
+
+    "dev": "vite --host 0.0.0.0",
+
+    "build": "vite build",
+
+    "preview": "vite preview --host 0.0.0.0"
+
+  },
+
+  "dependencies": {
+
+    "@vitejs/plugin-react": "latest",
+
+    "vite": "latest",
+
+    "react": "latest",
+
+    "react-dom": "latest",
+
+    "framer-motion": "latest",
+
+    "lucide-react": "latest",
+
+    "recharts": "latest",
+
+    "jspdf": "latest",
+
+    "html-to-image": "latest",
+
+    "papaparse": "latest"
+
+  },
+
+  "devDependencies": {}
+
+}
+
